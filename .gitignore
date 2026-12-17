@@ -1,0 +1,11 @@
+# Node
+node_modules/
+# macOS
+.DS_Store
+# Editor
+.vscode/
+.idea/
+# 临时文件
+*.tmp
+*.log
+
